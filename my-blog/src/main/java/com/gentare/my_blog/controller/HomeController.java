@@ -8,10 +8,10 @@ import org.springframework.web.servlet.ModelAndView;
 public class HomeController {
     @GetMapping("/")
     public ModelAndView dashboard(){
-        return new ModelAndView("dashboard/index");
+        return new ModelAndView("pages/dashboard/index");
     }
     @GetMapping("/about")
     public ModelAndView about(){
-        return new ModelAndView("dashboard/about");
+        return new ModelAndView("pages/dashboard/about");
     }
 }
